@@ -1,0 +1,69 @@
+==================
+Variables and literals
+==================
+
+// line comment
+let nama: string = "Akmal\n";
+const VALID_PIN: int = 281020;
+
+---
+
+(source_file
+  (line_comment)
+  (keyword)
+  (identifier)
+  (operator)
+  (builtin_type)
+  (operator)
+  (string
+    (escape_sequence))
+  (punctuation)
+  (keyword)
+  (identifier)
+  (operator)
+  (builtin_type)
+  (operator)
+  (number)
+  (punctuation))
+
+==================
+Function and struct declarations
+==================
+
+struct User {
+  name: string;
+}
+
+fn greet(u: User) -> void {
+  println(u.name);
+}
+
+---
+
+(source_file
+  (struct_decl
+    name: (identifier))
+  (punctuation)
+  (identifier)
+  (operator)
+  (builtin_type)
+  (punctuation)
+  (punctuation)
+  (fn_decl
+    name: (identifier))
+  (punctuation)
+  (identifier)
+  (operator)
+  (identifier)
+  (punctuation)
+  (operator)
+  (builtin_type)
+  (punctuation)
+  (call_expr
+    callee: (identifier))
+  (identifier)
+  (member_expr
+    property: (identifier))
+  (punctuation)
+  (punctuation)
+  (punctuation))
