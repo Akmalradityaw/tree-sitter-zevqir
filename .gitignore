@@ -1,0 +1,9 @@
+node_modules/
+build/
+*.wasm
+*.dll
+*.so
+*.dylib
+*.o
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+{
+  "name": "tree-sitter-zevqir",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the Zevqir programming language (.zvk)",
+  "author": "Akmal Raditya",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Akmalradityaw/tree-sitter-zevqir.git"
+  },
+  "homepage": "https://github.com/Akmalradityaw/tree-sitter-zevqir#readme",
+  "bugs": {
+    "url": "https://github.com/Akmalradityaw/tree-sitter-zevqir/issues"
+  },
+  "keywords": [
+    "tree-sitter",
+    "zevqir",
+    "zvk",
+    "parser",
+    "grammar",
+    "syntax-highlighting"
+  ],
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.zevqir",
+      "file-types": ["zvk"],
+      "highlights": "queries/highlights.scm"
+    }
+  ]
+}
